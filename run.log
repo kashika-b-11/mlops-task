@@ -1,0 +1,67 @@
+2026-02-25T19:18:38 | INFO     | Job started at 2026-02-25T19:18:38.814236Z
+2026-02-25T19:18:38 | INFO     | Arguments — input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-02-25T19:18:38 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-02-25T19:18:38 | INFO     | NumPy random seed set to 42
+2026-02-25T19:18:38 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-02-25T19:18:38 | INFO     | Starting rolling mean computation...
+2026-02-25T19:18:38 | INFO     | Rolling mean computed — window=5, NaN rows (first window-1): 4
+2026-02-25T19:18:38 | INFO     | Starting signal generation...
+2026-02-25T19:18:38 | INFO     | Signal generated — valid rows: 9996, signal=1 count: 4989, signal=0 count: 5007
+2026-02-25T19:18:38 | INFO     | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=30ms
+2026-02-25T19:18:38 | INFO     | Metrics written to metrics.json
+2026-02-25T19:18:38 | INFO     | Job completed successfully at 2026-02-25T19:18:38.844954Z
+2026-02-25T19:18:47 | INFO     | Job started at 2026-02-25T19:18:47.902504Z
+2026-02-25T19:18:47 | INFO     | Arguments — input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-02-25T19:18:47 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-02-25T19:18:47 | INFO     | NumPy random seed set to 42
+2026-02-25T19:18:47 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-02-25T19:18:47 | INFO     | Starting rolling mean computation...
+2026-02-25T19:18:47 | INFO     | Rolling mean computed — window=5, NaN rows (first window-1): 4
+2026-02-25T19:18:47 | INFO     | Starting signal generation...
+2026-02-25T19:18:47 | INFO     | Signal generated — valid rows: 9996, signal=1 count: 4989, signal=0 count: 5007
+2026-02-25T19:18:47 | INFO     | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=29ms
+2026-02-25T19:18:47 | INFO     | Metrics written to metrics.json
+2026-02-25T19:18:47 | INFO     | Job completed successfully at 2026-02-25T19:18:47.932326Z
+2026-02-25T19:18:47 | ERROR    | Job failed: [Errno 32] Broken pipe
+Traceback (most recent call last):
+  File "/home/claude/run.py", line 171, in main
+    print(json.dumps(metrics, indent=2))
+BrokenPipeError: [Errno 32] Broken pipe
+2026-02-25T19:18:47 | INFO     | Error metrics written to metrics.json
+2026-02-25T19:18:47 | INFO     | Job ended with error at 2026-02-25T19:18:47.933758Z
+2026-02-25T19:18:59 | INFO     | Job started at 2026-02-25T19:18:59.558249+00:00
+2026-02-25T19:18:59 | INFO     | Arguments — input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-02-25T19:18:59 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-02-25T19:18:59 | INFO     | NumPy random seed set to 42
+2026-02-25T19:18:59 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-02-25T19:18:59 | INFO     | Starting rolling mean computation...
+2026-02-25T19:18:59 | INFO     | Rolling mean computed — window=5, NaN rows (first window-1): 4
+2026-02-25T19:18:59 | INFO     | Starting signal generation...
+2026-02-25T19:18:59 | INFO     | Signal generated — valid rows: 9996, signal=1 count: 4989, signal=0 count: 5007
+2026-02-25T19:18:59 | INFO     | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=47ms
+2026-02-25T19:18:59 | INFO     | Metrics written to metrics.json
+2026-02-25T19:18:59 | INFO     | Job completed successfully at 2026-02-25T19:18:59.606355+00:00
+2026-02-25T19:31:39 | INFO     | Job started at 2026-02-25T19:31:39.958796+00:00
+2026-02-25T19:31:39 | INFO     | Arguments — input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-02-25T19:31:39 | INFO     | Config loaded and validated — seed=42, window=5, version=v1
+2026-02-25T19:31:39 | INFO     | NumPy random seed set to 42
+2026-02-25T19:31:39 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-02-25T19:31:39 | INFO     | Starting rolling mean computation...
+2026-02-25T19:31:39 | INFO     | Rolling mean computed — window=5, NaN warm-up rows: 4 (first window-1 rows, assigned signal=0)
+2026-02-25T19:31:39 | INFO     | Starting signal generation...
+2026-02-25T19:31:39 | INFO     | Signal generated — total rows: 10000, signal=1: 4989, signal=0: 5011
+2026-02-25T19:31:39 | INFO     | Metrics — rows_processed=10000, signal_rate=0.4989, latency_ms=18ms
+2026-02-25T19:31:39 | INFO     | Metrics written to metrics.json
+2026-02-25T19:31:39 | INFO     | Job completed successfully at 2026-02-25T19:31:39.977790+00:00
+2026-02-26T01:13:28 | INFO     | Job started at 2026-02-25T19:43:28.503283+00:00
+2026-02-26T01:13:28 | INFO     | Arguments � input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-02-26T01:13:28 | INFO     | Config loaded and validated � seed=42, window=5, version=v1
+2026-02-26T01:13:28 | INFO     | NumPy random seed set to 42
+2026-02-26T01:13:28 | INFO     | Dataset loaded � 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-02-26T01:13:28 | INFO     | Starting rolling mean computation...
+2026-02-26T01:13:28 | INFO     | Rolling mean computed � window=5, NaN warm-up rows: 4 (first window-1 rows, assigned signal=0)
+2026-02-26T01:13:28 | INFO     | Starting signal generation...
+2026-02-26T01:13:28 | INFO     | Signal generated � total rows: 10000, signal=1: 4989, signal=0: 5011
+2026-02-26T01:13:28 | INFO     | Metrics � rows_processed=10000, signal_rate=0.4989, latency_ms=108ms
+2026-02-26T01:13:28 | INFO     | Metrics written to metrics.json
+2026-02-26T01:13:28 | INFO     | Job completed successfully at 2026-02-25T19:43:28.615055+00:00
